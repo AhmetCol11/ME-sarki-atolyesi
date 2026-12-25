@@ -1,0 +1,27 @@
+# Ayrı kurulan model ve motor
+ACE-Step-1.5/
+whisper/
+
+# Üretilen şarkılar ve yüklenen sesler
+ciktilar/
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.ogg
+
+# Gizli bilgi
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

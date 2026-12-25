@@ -1,0 +1,2 @@
+# torch, torchaudio, transformers, numpy ve soundfile ACE-Step kurulumundan gelir
+streamlit==1.69.0
